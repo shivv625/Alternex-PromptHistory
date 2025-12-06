@@ -1,0 +1,4 @@
+Privacy notice:
+- This extension stores prompt text locally in your browser only (chrome.storage.local).
+- No data is uploaded to any server.
+- If you enable any export/sync feature in future updates, you will be asked explicitly.
